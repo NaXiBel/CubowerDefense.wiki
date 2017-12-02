@@ -44,6 +44,14 @@ Le projet sera mené en binôme.
 
 La création d'un jeu sous Unity et en C# constitue une première expérience en la matière.
 
+# Gestion de projet
+
+## Méthode Agile
+
+
+Nous fonctionnerons en plusieurs sprints de quinze jours à l'issue desquels nous présenterons un incrément du produit, potentiellement livrable.
+
+
 
 
 
