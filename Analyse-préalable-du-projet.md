@@ -81,6 +81,14 @@ Les différentes étapes sont susceptibles d'être légèrement modifiées au co
 | 4  | Le livrable ne fonctionne pas sur le matériel de démonstration | Faible | 
 
 
+# Annexes
 
+Cette partie présente nos premières ébauches en matière de conception.
 
+## Diagramme de classe
 
+![Diagramme de classes](https://image.noelshack.com/fichiers/2017/49/1/1512397563-diag-class.jpg)
+
+## Diagramme de cas d'utilisation
+
+![Diagramme de cas d'utilisation](https://image.noelshack.com/fichiers/2017/49/1/1512398683-usecasediagram1.jpg)
