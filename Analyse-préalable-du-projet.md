@@ -48,8 +48,27 @@ La création d'un jeu sous Unity et en C# constitue une première expérience en
 
 ## Méthode Agile
 
+La méthode Agile nous parait adaptée, car elle permet une implémentation directe à partir d'une première ébauche de la partie conception. Cette approche est par ailleurs plus facilement applicable sur une petite équipe: la nôtre étant composée de deux personnes.
 
-Nous fonctionnerons en plusieurs sprints de quinze jours à l'issue desquels nous présenterons un incrément du produit, potentiellement livrable.
+Elle consiste pour chaque groupe de fonctionnalités à : 
+
+1. Faire une ébauche de la partie conception
+2. Commencer à coder
+3. Avoir un échange avec le client 
+4. Affiner le produit en conséquence dans le cycle suivant ("_**goto 1**_")
+
+L'implémentation se fera par cycles au cours desquels nous affinerons les diagrammes de conception de chaque partie fonctionnelle du projet. Nous fonctionnerons en plusieurs sprints de **quinze jours** à l'issue desquels nous présenterons un incrément du produit, potentiellement livrable. Ensuite en fonction des retours, nous tiendrons compte des remarques pour le cycle suivant. 
+
+## 
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|   |   |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
+
+
+
 
 
 
