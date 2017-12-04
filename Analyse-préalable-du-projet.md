@@ -71,11 +71,14 @@ Les différentes étapes sont susceptibles d'être légèrement modifiées au co
 | 4  | GUI, shop, gestion points de vie et argent | 17/01/2018 | 31/01/2018|  
 | 5  | Enrichissement des mécaniques de jeu | 1/02/2018 | 15/02/2018 |
 
+## Analyse des risques
 
-
-
-
-
+| **No**  | **Descriptif**  | **Evaluation**  | 
+|:---:|:---:|:---:|
+| 1  | Le projet n'est pas complet ou ne fonctionne pas | Critique  |
+| 2  | Les fonctionnalités implémentées ne correspondent pas à celles attendues | Moyen | 
+| 3  | Les délais ne sont pas respectés |  Moyen |
+| 4  | Le livrable ne fonctionne pas sur le matériel de démonstration | Faible | 
 
 
 
