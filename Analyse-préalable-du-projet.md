@@ -89,6 +89,10 @@ Cette partie présente nos premières ébauches en matière de conception.
 
 ![Diagramme de classes](https://image.noelshack.com/fichiers/2017/49/1/1512397563-diag-class.jpg)
 
+Ce diagramme sera l'objet de nos premiers sprints. Même s'il représente l'idée globale que nous nous faisons de la structure du programme concernant les interactions entre les différents objets, il sera très probablement amené à évoluer au cours des différents sprints. 
+
 ## Diagramme de cas d'utilisation
 
-![Diagramme de cas d'utilisation](https://image.noelshack.com/fichiers/2017/49/1/1512398683-usecasediagram1.jpg)
+![Diagramme de cas d'utilisation](https://image.noelshack.com/fichiers/2017/49/1/1512399624-usecasediagram1.jpg)
+
+Il illustre les interactions principales de l'utilisateur avec le jeu. Le joueur aura des interactions limitées, jouant un rôle de "superviseur". Il pourra gérer les tours (les acheter, les supprimer ou bien les faire évoluer) à l'aide d'une boutique simple. Il aura également la possibilité de stopper le jeu, puis de le reprendre après. 
