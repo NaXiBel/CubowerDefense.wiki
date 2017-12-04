@@ -1,1 +1,1 @@
-Welcome to the CubowerDefense wiki!
+<font color="red">Welcome to the CubowerDefense</font> wiki!
