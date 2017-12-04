@@ -59,14 +59,17 @@ Elle consiste pour chaque groupe de fonctionnalités à :
 
 L'implémentation se fera par cycles au cours desquels nous affinerons les diagrammes de conception de chaque partie fonctionnelle du projet. Nous fonctionnerons en plusieurs sprints de **quinze jours** à l'issue desquels nous présenterons un incrément du produit, potentiellement livrable. Ensuite en fonction des retours, nous tiendrons compte des remarques pour le cycle suivant. 
 
-## 
+## Objectifs des sprints 
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+Les différentes étapes sont susceptibles d'être légèrement modifiées au cours du projet, notamment en fonction du temps et de notre avancée.
 
+| **Étapes clés**  | **Descriptif**  | **Date de début**  |  **Date de fin** |   
+|:---:|:---:|:---:|:---:|
+| 1  | Génération de la Map | 2/12/2017  | 17/12/2017  | 
+| 2  | Ennemis et vagues d'ennemis  | 18/12/2017   | 1/01/2018   | 
+| 3  | Tours et interactions avec les ennemis  |  2/01/2018 | 16/01/2018 |
+| 4  | GUI, shop, gestion points de vie et argent | 17/01/2018 | 31/01/2018|  
+| 5  | Enrichissement des mécaniques de jeu | 1/02/2018 | 15/02/2018 |
 
 
 
