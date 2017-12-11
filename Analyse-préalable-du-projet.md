@@ -97,7 +97,7 @@ Ce diagramme sera l'objet de nos premiers sprints. Même s'il représente l'idé
 
 Il illustre les interactions principales de l'utilisateur avec le jeu. Le joueur aura des interactions limitées, jouant un rôle de "superviseur". Il pourra gérer les tours (les acheter, les supprimer ou bien les faire évoluer) à l'aide d'une boutique simple. Il aura également la possibilité de stopper le jeu, puis de le reprendre après. 
 
-# Livrable
+# Livrables
 
 ## Code source
 
