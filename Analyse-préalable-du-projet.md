@@ -97,5 +97,26 @@ Ce diagramme sera l'objet de nos premiers sprints. Même s'il représente l'idé
 
 Il illustre les interactions principales de l'utilisateur avec le jeu. Le joueur aura des interactions limitées, jouant un rôle de "superviseur". Il pourra gérer les tours (les acheter, les supprimer ou bien les faire évoluer) à l'aide d'une boutique simple. Il aura également la possibilité de stopper le jeu, puis de le reprendre après. 
 
+# Livrable
+
+## Code source
+
+Un archive zip sera transmise contenant l'ensemble des fichiers du projet (ou l'ensemble des fichiers du répertoire dédié au projet de unity). Le code source sera également accessible sur Github, et régulièrement mis à jour en fonction de notre avancement. Le code sera également documenté. 
+
+## Exécutable
+
+L'exécutable du projet sera également fourni, et contiendra le ".exe", ainsi que les différentes ressources nécessaires à son exécution (.dll etc ...). 
+
+## Documents annexes
+
+Un certain nombre de documents seront livrés : 
+
+* Le document d'analyse que voici
+* Les rapports d'avancement du 18/12/2017 et 15/01/2018
+* Les documents de conception (régulièrement mis à jour à l'issue de chaque sprint)
+* Les documents finaux à rendre pour mi-février
+
+
+
 
 
