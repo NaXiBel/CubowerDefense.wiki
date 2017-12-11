@@ -101,7 +101,7 @@ Il illustre les interactions principales de l'utilisateur avec le jeu. Le joueur
 
 ## Code source
 
-Un archive zip sera transmise contenant l'ensemble des fichiers du projet (ou l'ensemble des fichiers du répertoire dédié au projet de unity). Le code source sera également accessible sur Github, et régulièrement mis à jour en fonction de notre avancement. Le code sera également documenté. 
+Une archive zip sera transmise contenant l'ensemble des fichiers du projet (ou l'ensemble des fichiers du répertoire dédié au projet de Unity). Le code source sera également accessible sur Github, et régulièrement mis à jour en fonction de notre avancement. Le code sera également documenté. 
 
 ## Exécutable
 
@@ -113,10 +113,10 @@ Un certain nombre de documents seront livrés :
 
 * Le document d'analyse que voici
 * Les rapports d'avancement du 18/12/2017 et 15/01/2018
-* Les documents de conception (régulièrement mis à jour à l'issue de chaque sprint)
+* Les documents de conception 
 * Les documents finaux à rendre pour mi-février
 
-
+A l'issue de chaque sprint les documents d'analyse seront complétés avec les diagrammes UML correspondant à la partie que nous aurons implémentée.
 
 
 
