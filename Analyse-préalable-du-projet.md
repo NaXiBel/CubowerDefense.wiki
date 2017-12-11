@@ -118,5 +118,6 @@ Un certain nombre de documents seront livrés :
 
 A l'issue de chaque sprint les documents d'analyse seront complétés avec les diagrammes UML correspondant à la partie que nous aurons implémentée.
 
+## Achèvement d'un sprint
 
-
+Un "**Produit Minimum Viable**" (ou incrément de produit) sera présenté à la fin de chaque sprint. Celui sera capable de représenter les interactions entre plusieurs classes à l'aide des notions de programmation orientée objet (héritage, polymorphisme ...), et sera perfectionné au fil des sprints suivants. 
