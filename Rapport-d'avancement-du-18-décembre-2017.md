@@ -44,6 +44,19 @@ Le type d'ennemi basique fabriqué pour les besoins de ce premier sprint est une
 
 ![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-enemymove.png)
 
+**Début** : à l’instanciation d’un ennemi sur la carte depuis le point d’entrée.
+
+**Fin** : jusqu’à ce qu’il atteigne le dernier Waypoint ou soit détruit.
+
+**Interactions** :
+
+* _Enemy_ va tout d’abord trouver le prochain Waypoint
+* Puis _Enemy_ s’y dirigera en ligne droite.
+* Les précédentes actions sont répétées jusqu’à ce qu’il n’y ait plus de Waypoint à atteindre ou que l’_Enemy_ soit détruit.
+ 
+
+
+
 ### Séquence
 
 ![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-enemymoveseq.png)
@@ -58,6 +71,16 @@ Le type d'ennemi basique fabriqué pour les besoins de ce premier sprint est une
 ### Cas d'utilisation
 
 ![](https://image.noelshack.com/fichiers/2017/50/7/1513526881-wavespawner.png)
+
+**Début**: au lancement du jeu, puis un certain nombre de secondes après la fin de la précédente vague (countdown).
+
+**Fin** : après que le dernier ennemi ait été instancié sur la map.
+
+**Interactions**:
+
+* _WaveSpawner_ paramètre chacune des _Wave_ avec une liste associative de types d’ennemis à instancier et leur nombre selon un algorithme .
+* _Wave_ instancie chacun des ennemis (_Enemy_) sur la carte en se conformant au paramétrage de _WaveSpawner_
+
 
 ### Séquence
 
