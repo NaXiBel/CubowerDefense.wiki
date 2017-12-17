@@ -57,13 +57,16 @@ Le type d'ennemi basique fabriqué pour les besoins de ce premier sprint est une
 
 
 
-### Séquence
+### Descriptions des scénarios
 
-![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-enemymoveseq.png)
+![](https://image.noelshack.com/fichiers/2017/50/7/1513532258-enemymoveseq.png)
 
-### Classes
+L'objet de la classe _Enemy_ va appeler la méthode _GetNextWaypoint()_ et récupérer le prochain point de passage auprès de la classe Waypoints. Il s'agit d'un objet de type _Transform_ qui regroupe les informations de position et de rotation de l'objet. A partir de la position du prochain Waypoint, l'objet _Enemy_ va effectuer une translation de 1 * speed chaque seconde en direction de ce dernier. 
 
-![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-waypointsuml.png)
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513533008-waypointsuml.png)
+
+La map étant statique, la classe _Waypoints_ (statique elle aussi) contient un tableau regroupant les points de passages du chemin. L'index du tableau correspond à l'ordre de passage des ennemis : la vague cherchera tout d'abord à atteindre le point d'index 0, puis celui d'index 1, etc ... Du point de vue de Unity, _Waypoints_ est liée à au GameObject Waypoints qui a pour enfants les différents points de passages. 
 
 
 ## Génération des ennemis
@@ -82,11 +85,42 @@ Le type d'ennemi basique fabriqué pour les besoins de ce premier sprint est une
 * _Wave_ instancie chacun des ennemis (_Enemy_) sur la carte en se conformant au paramétrage de _WaveSpawner_
 
 
-### Séquence
+### Description des scénarios
 
-![](https://image.noelshack.com/fichiers/2017/50/7/1513526881-seq-wavespawner.png)
+![](https://image.noelshack.com/fichiers/2017/50/7/1513533433-seq-wavespawner.png)
 
-### Classes
+La classe statique _WaveSpawner_ va créer une _Wave_ en paramétrant son contenu (type d'ennemis - pour l'instant il n'y en a qu'un -, et l'effectif de chaque). En fonction du contenu paramétré, l'objet _Wave_ crée à son tour les différents ennemis. Les ennemis de la vague vont alors faire leur chemin sur la map, et une fois arrivés au dernier point de passage en avertisse leur vague d'appartenance avant de se détruire. Nous avons implémenté ceci à l'aide du pattern Observateur. 
 
-![](https://image.noelshack.com/fichiers/2017/50/7/1513526881-waveuml2.png)
+Pour l'instant, le pattern ne concerne que _Wave_ et _Enemy_. Nous prévoyons de l'étendre à _WaveSpawner_ pour qu'elle puisse cadencer les successions de vagues, puis de l'étendre aux fonctionnalités faisant l'objet de sprints ultérieurs. 
 
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513534554-waveuml2.png)
+
+# Deuxième Sprint
+
+Il commencera le **18 décembre 2017** pour s'étendre jusqu'au **1er janvier 2018**. 
+
+Son objectif sera de pallier aux lacunes que nous avons sur le premier sprint en matière de programmation orientée objet : le fonctionnement "basique" d'Unity ne nous permet pas d'utiliser le polymorphisme comme nous le devrions normalement. Le fait que la majorité des classes, dont _Enemy_ soient rattachées à un GameObject et héritent d'une classe Unity appelée _MonoBehaviour_ (qui permet d'appeler les fonctions _Update()_, _Start()_, _Awake()_ et _Instantiate()_) empêche l'utilisation de l'opérateur _**new**_.
+
+Cette particularité nous posera un sérieux problème lors de l'implémentation des classes IWaveSelector ayant pour rôle de renvoyer le contenu de chaque vague. L'idéal serait de pouvoir faire la chose suivante : 
+
+````
+Enemy e1 = new NormalEnemy();
+Enemy e2 = new HeavyEnemy();
+waveComponents.Add(e1, 10);
+waveComponents.Add(e2,20);
+````
+
+Implémenter un modèle MVC serait une solution à ce problème : ainsi seule la classe Vue de _Enemy_ hériterait de _MonoBehaviour_. Ce serait une bonne solution car les fonctions _Update()_, _Awake()_, _Start()_ et _Initialise()_ ne sont utiles qu'à des fins d'affichage. De plus, cela augmenterait la lisibilité. 
+
+Une fois cette première tâche réalisée, nous nous pencherons sur les tourelles, leur rotation et leur tir. 
+
+Voici le récapitulatif du deuxième sprint
+
+|  Tâche n° | Description | Estimation (en j) | 
+|---|---|---|
+| 1  | Implémenter le modèle MVC pour _Enemy_ | 0,5  |
+| 2  | Implémenter la gestion de plusieurs vagues successives  | 0,25  | 
+| 3  | Implémenter l'Observateur pour _WaveSpawner_ | 0,25  | 
+| 4  | Implémenter la rotation de tourelle| 0,5 | 
+| 5  | Implémenter le tir | 0,5 |
