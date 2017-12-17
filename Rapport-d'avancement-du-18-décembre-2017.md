@@ -22,12 +22,48 @@ Quelques précisions sur les tâches réalisées :
 
 **Tâche n°5** : pour l'instant, une seule vague est à l'oeuvre. Elle envoie le même type d'ennemis à l'infini, et détecte la disparition d'un ennemi. 
 
+![](https://image.noelshack.com/fichiers/2017/50/7/1513525818-dem-1-convertimage.png)
+![](https://image.noelshack.com/fichiers/2017/50/7/1513525818-dem-2-convertimage.png)
+![](https://image.noelshack.com/fichiers/2017/50/7/1513525818-dem-3-convertimage.png)
+
+
 # Cahier de conception sprint 1
 
 ## Map
 
+La Map est réalisée à l'aide de Unity. Elle se décompose en 128 cases (représentées par des cubes de dimension xyz(4,1,4). 
+Elle présente un point d'entrée, et un point d"arrivée.
+
 ## Ennemi
 
-## Génération d'ennemis
+Le type d'ennemi basique fabriqué pour les besoins de ce premier sprint est une boule rouge. Elle est stockée en tant que _Prefab_ dans un fichier ressource pour pouvoir être généré dynamiquement
 
-## Mouvement des ennemis
+## Mouvement de l'ennemi
+
+### Cas d'utilisation
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-enemymove.png)
+
+### Séquence
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-enemymoveseq.png)
+
+### Classes
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513526673-waypointsuml.png)
+
+
+## Génération des ennemis
+
+### Cas d'utilisation
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513526881-wavespawner.png)
+
+### Séquence
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513526881-seq-wavespawner.png)
+
+### Classes
+
+![](https://image.noelshack.com/fichiers/2017/50/7/1513526881-waveuml2.png)
+
