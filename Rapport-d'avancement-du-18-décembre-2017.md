@@ -31,9 +31,9 @@ Quelques précisions sur les tâches réalisées :
 
 # Bilan
 
-**Avancement : ** L'objectif de initial de notre sprint a été atteint. La map a été entièrement créée. Ainsi, nous avons pu terminer le déplacement des ennemis, ainsi qu'une partie de leur génération.
+**Avancement :** L'objectif de initial de notre sprint a été atteint. La map a été entièrement créée. Ainsi, nous avons pu terminer le déplacement des ennemis, ainsi qu'une partie de leur génération.
 
-**Difficultés: ** L'utilisation basique d'Unity nous empêcherait d'utiliser pleinement le polymorphisme, notamment à cause de l'héritage obligatoire de _Monobehaviour_ pour toute classe utilisant les méthodes _Start()_, _Update()_ et _Instantiate()_ de Unity. Dans le cas actuel, il est impossible d'utiliser l'opérateur **new** pour créer des objets _Enemy_. Ces méthodes ne concernant que l'affichage, nous utiliserons le pattern MVC (Model View Controller). 
+**Difficultés:** L'utilisation basique d'Unity nous empêcherait d'utiliser pleinement le polymorphisme, notamment à cause de l'héritage obligatoire de _Monobehaviour_ pour toute classe utilisant les méthodes _Start()_, _Update()_ et _Instantiate()_ de Unity. Dans le cas actuel, il est impossible d'utiliser l'opérateur **new** pour créer des objets _Enemy_. Ces méthodes ne concernant que l'affichage, nous utiliserons le pattern MVC (Model View Controller). 
 
 # Contenu prévisionnel du sprint 2
 
