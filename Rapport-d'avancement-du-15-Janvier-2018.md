@@ -1,4 +1,4 @@
-# Contenu final du sprint 1
+# Contenu final du sprint 2
 
 Nous avons finalement étendu notre sprint au mouvement des ennemis, et à leur méthode de génération sur la map. 
 
