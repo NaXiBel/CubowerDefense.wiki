@@ -6,7 +6,7 @@ Nous avons finalement étendu notre sprint au mouvement des ennemis, et à leur 
 |---|---|---|---|
 | 1  | Implémenter le modèle MVC pour _Enemy_ | 100% | Oui(*) |
 | 2  | Implémenter la gestion de plusieurs vagues successives  | 99%  | Oui(**) |
-| 3  | Implémenter le MVC pour _Turret_| 100% | Oui |
+| 3  | Implémenter le MVC pour _Turret_| 95% | Oui |
 | 4  | Implémenter la rotation de la tourelle| 100% | Oui(***) |
 | 5  | Implémenter la construction et le positionnement de la tourelle par l'utilisateur| 100% | Oui |
 
@@ -30,9 +30,9 @@ Quelques précisions sur les tâches réalisées :
 
 **Tâche n°3** : Mêmes remarques que pour la tache n°1 (jusqu'à présent, la situation est susceptible de changer aux prochains sprints)
 
-**Tâche n°4** : La tourelle prend à chaque fois l'ennemi le plus proche à sa portée, et le suit (en pivotant) jusqu'à ce qu'il soit hors de portée. 
-
 Il reste également à faire en sorte à ce que le contrôleur se déconnecte de sa cible une fois celle-ci morte.
+
+**Tâche n°4** : La tourelle prend à chaque fois l'ennemi le plus proche à sa portée, et le suit (en pivotant) jusqu'à ce qu'il soit hors de portée. 
 
 **Tâche n°5** : L'utilisateur peut dès à présent construire une tourelle en cliquant sur une case de la map libre (c.a.d ne comportant pas de tourelle). Nous avons pris des modèles 3D libres de droit pour les tourelles en attendant d'en créer sur Blender par nous-mêmes. 
 
