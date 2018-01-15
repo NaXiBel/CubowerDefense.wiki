@@ -32,6 +32,8 @@ Quelques précisions sur les tâches réalisées :
 
 **Tâche n°4** : La tourelle prend à chaque fois l'ennemi le plus proche à sa portée, et le suit (en pivotant) jusqu'à ce qu'il soit hors de portée. 
 
+Il reste également à faire en sorte à ce que le contrôleur se déconnecte de sa cible une fois celle-ci morte.
+
 **Tâche n°5** : L'utilisateur peut dès à présent construire une tourelle en cliquant sur une case de la map libre (c.a.d ne comportant pas de tourelle). Nous avons pris des modèles 3D libres de droit pour les tourelles en attendant d'en créer sur Blender par nous-mêmes. 
 
 ![](https://image.noelshack.com/fichiers/2018/02/7/1515966863-sprint2-1.png)
